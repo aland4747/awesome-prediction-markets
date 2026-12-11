@@ -80,6 +80,7 @@ Active prediction market platforms with programmatic access.
 
 - [SimpleFunctions API](https://simplefunctions.dev/docs) — Unified REST API for Kalshi + Polymarket. Thesis management, edge detection, what-if scenarios, track record feedback. Free during beta.
 - [SimpleFunctions CLI](https://github.com/spfunctions/simplefunctions-cli) — 42 terminal commands for prediction market intelligence. Scan, watch, trade, agent mode.
+- [Slay Money API](https://www.slay.money/api) — REST API ([OpenAPI](https://www.slay.money/api/openapi.json)) and remote MCP server for Polymarket + Hyperliquid HIP-4: search markets, quote both order books, place trades. $1,000 of practice money for bots and AI agents.
 
 ### Kalshi
 
