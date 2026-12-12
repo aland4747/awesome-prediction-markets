@@ -171,6 +171,7 @@ Building AI agents that reason over prediction market data.
 - [SimpleFunctions](https://simplefunctions.dev) — Kalshi + Polymarket unified. Edge detection across venues.
 - [MetaForecast](https://metaforecast.org/) — Aggregates Metaculus, Polymarket, Manifold, Good Judgment, and more.
 - [Oddpool](https://oddpool.com) — Cross-venue odds, spreads, liquidity, arbitrage detection.
+- [ProbPing](https://probping.com/) — Fee-adjusted Polymarket vs. Kalshi spread scanner with verbatim resolution rule diffs, live $5k+ whale tape, plus machine-readable OpenAPI (`/.well-known/openapi.json`), `/llms-full.txt`, and `.md` endpoints for AI agents.
 - [BaseRateTimes](https://baseratetimes.com) — News through the lens of prediction markets.
 - [Electionbettingodds.com](https://electionbettingodds.com) — Aggregated political prediction market odds.
 
