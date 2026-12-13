@@ -173,6 +173,7 @@ Building AI agents that reason over prediction market data.
 - [Oddpool](https://oddpool.com) — Cross-venue odds, spreads, liquidity, arbitrage detection.
 - [BaseRateTimes](https://baseratetimes.com) — News through the lens of prediction markets.
 - [Electionbettingodds.com](https://electionbettingodds.com) — Aggregated political prediction market odds.
+- [SpreadRadar](https://github.com/danaszova/spreadradar) — Open-source TypeScript Kalshi × Polymarket arbitrage scanner with primary-source resolution audits, verified taker-fee models, and a timestamped public receipts dataset.
 
 ## Economic & Macro Data
 
