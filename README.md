@@ -157,6 +157,7 @@ Building AI agents that reason over prediction market data.
 - [Polymarket CLOB Data](https://docs.polymarket.com/#get-markets) — Markets, orderbook, trades.
 - [Metaculus API](https://www.metaculus.com/api/) — Questions, forecasts, community predictions.
 - [MetaForecast](https://metaforecast.org/) — Aggregated forecasts across platforms.
+- [PerpMeter Polymarket meter (JSON)](https://perpmeter.com/api/v1/polymarket-meter.json) — Free, keyless JSON of how profitable Polymarket wallets are positioned on live Bitcoin markets. Docs: [screener API](https://perpmeter.com/screener-api/).
 
 ### Historical Datasets
 
