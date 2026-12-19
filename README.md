@@ -80,6 +80,7 @@ Active prediction market platforms with programmatic access.
 
 - [SimpleFunctions API](https://simplefunctions.dev/docs) — Unified REST API for Kalshi + Polymarket. Thesis management, edge detection, what-if scenarios, track record feedback. Free during beta.
 - [SimpleFunctions CLI](https://github.com/spfunctions/simplefunctions-cli) — 42 terminal commands for prediction market intelligence. Scan, watch, trade, agent mode.
+- - [Prediction Markets Feed (Apify)](https://apify.com/cobaltfern/prediction-markets-feed) — Kalshi and Polymarket open markets as one normalized JSON/CSV list (probability, bid/ask, 24h change, volume, liquidity, close date), with filters and odds-change checks between runs. Pay per market.
 
 ### Kalshi
 
