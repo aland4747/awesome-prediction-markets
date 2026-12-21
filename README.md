@@ -119,6 +119,7 @@ Connect LLMs to prediction market data via the Model Context Protocol.
 - [fred-mcp-server](https://github.com/kablewy/fred-mcp-server) — FRED economic data for Claude/Cursor.
 - [mcp-fredapi](https://github.com/Jaldekoa/mcp-fredapi) — FRED API with series search and category browsing.
 - [imf-data-mcp](https://github.com/c-cf/imf-data-mcp) — IMF economic data via SDMX 3.0 API.
+- **[PrognosX](https://prognosx.com/en/mcp)** — Remote Streamable HTTP MCP server (`https://prognosx.com/mcp`, 11 tools, no auth) for live Polymarket sports market prices, large-bet tracking, wallet records, and a daily 5-AI sports forecast league (Grok, Claude, ChatGPT, DeepSeek, Gemini).
 
 ## CLI Tools
 
